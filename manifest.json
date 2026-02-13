@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Bloqueador de Sites",
+  "version": "1.0",
+  "description": "Fecha automaticamente sites específicos.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
